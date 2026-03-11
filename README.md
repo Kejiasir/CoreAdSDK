@@ -1,0 +1,2 @@
+# CoreAdSDK
+CoreAdSDK binary distribution.
